@@ -1,0 +1,1 @@
+I am releasing this for any new python programmers like me hwo want to learn functions but are too lazy to learn them. I used chatgpt to teach my the elements and played around to see what i could make, glhf.
